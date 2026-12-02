@@ -30,7 +30,7 @@
 | 原始目录 | `Java/18HelloAndroid` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaHelloAndroid`](https://github.com/YuZhangWang/JavaHelloAndroid) |
-| 配套博客 | [Hello Android](https://yuzhang.wang/project-java-hello-android/) |
+| 配套博客 | [Hello Android](https://yuzhang.wang/271-java-hello-android/) |
 
 ## 目录结构
 
@@ -130,7 +130,7 @@ public final class BuildConfig {
 
 ## 相关文章
 
-- 博客文章：[Hello Android](https://yuzhang.wang/project-java-hello-android/)
+- 博客文章：[Hello Android](https://yuzhang.wang/271-java-hello-android/)
 - GitHub 仓库：[JavaHelloAndroid](https://github.com/YuZhangWang/JavaHelloAndroid)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
